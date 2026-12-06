@@ -1,0 +1,139 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Nunito:wght@400;600;700&display=swap" rel="stylesheet">
+    <title>Shopping List</title>
+    <link rel="stylesheet" href="Shopping.css">
+</head>
+<body>
+    
+    <main class="card">
+            
+        <!-- Header -->
+        <header class="app-header">
+            <img class="backect" src="image/backet.png" alt="">
+            <div class="gap">
+            <h1>Shopping List</h1>
+            <p>Good food, Good Mood!</p>
+            </div>
+            <img class="sparkle" src="image/sparkle.png">
+        </header>
+
+        <!-- Section 1: Add Item -->
+        <section class="add-section">
+            <h2>Add Item</h2>
+            <form id="shopForm" novalidate>
+                <div class="field">
+                    <label for="itemName">Item Name</label>
+                    <input type="text" id="itemName" placeholder="e.g. Milk">
+                </div>
+
+                <div class="field">
+                    <label for="itemQty">Qty</label>
+                    <input type="number" id="itemQty" min="1" value="1">
+                </div>
+
+                <div class="field">
+                    <label for="itemPrice">Price (₹)</label>
+                    <input type="number" id="itemPrice" min="0" step="0.01" placeholder="0.00">
+                </div>
+
+                <div class="field">
+                    <label for="itemCategory">Category</label>
+                    <select id="itemCategory">
+                        <option value="Groceries">Groceries</option>
+                        <option value="Vegetables">Vegetables</option>
+                        <option value="Fruits">Fruits</option>
+                        <option value="Household">Household</option>
+                        <option value="Other">Other</option>
+                    </select>
+                </div>
+
+                <button type="submit" id="addBtn">Add Item</button>
+            </form>
+            <p id="errorMsg"></p>
+        </section>
+
+        <!-- Section 2: Your List -->
+        <section class="list-section">
+            <h2>Your List</h2>
+
+            <div class="toolbar">
+                <input type="search" id="search" placeholder="Search items...">
+                <select id="filterCategory">
+                    <option value="All">All</option>
+                    <option value="Groceries">Groceries</option>
+                    <option value="Vegetables">Vegetables</option>
+                    <option value="Fruits">Fruits</option>
+                    <option value="Household">Household</option>
+                    <option value="Other">Other</option>
+                </select>
+            </div>
+
+            <div class="table-wrap">
+                <table>
+                    <thead>
+                        <tr>
+                            <th>Bought</th>
+                            <th>Item</th>
+                            <th>Qty</th>
+                            <th>Price</th>
+                            <th>Total</th>
+                            <th>Category</th>
+                            <th>Action</th>
+                        </tr>
+                    </thead>
+                    <tbody id="listBody">
+                        <!-- JS will fill this. Each row will look like:
+                        <tr class="bought">
+                            <td><input type="checkbox" class="boughtbox" data-id="..."></td>
+                            <td>Milk</td>
+                            <td>2</td>
+                            <td>₹50.00</td>
+                            <td>₹100.00</td>
+                            <td><span class="badge">Groceries</span></td>
+                            <td><button class="deletebtn" data-id="...">Delete</button></td>
+                        </tr>
+                        -->
+                    </tbody>
+                </table>
+            </div>
+
+            <p id="emptyMsg" hidden>No items yet. Add your first item above.</p>
+        </section>
+
+        <!-- Summary bar -->
+        <footer class="summary">
+            <div class="total">
+                <img src="image/vegetables.png" alt="">
+                <div class="first">
+                    <div>Total Items </div>
+                    <strong id="totalItems">0</strong>
+                </div>    
+            </div>
+            <div class="count">
+                <img src="image/check (1).png" alt="">
+                <div class="secoud">
+                    <div>Bought </div>
+                    <strong id="boughtCount">0</strong>
+                </div>    
+                </div>
+            <div class="overall">
+                <img src="image/ruppe.png" alt="">
+                <div class="thrid">
+                    <div>Total Cost </div>
+                    <strong id="totalCost">0</strong>
+                </div>    
+            </div>
+
+        </footer>
+
+    </main>
+
+    <script src="Shopping.js"></script>
+</body>
+</html>

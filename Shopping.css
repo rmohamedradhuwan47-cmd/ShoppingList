@@ -1,0 +1,290 @@
+*{
+    padding: 0;
+    margin: 0;
+    font-family: 'Nunito', sans-serif;
+}
+body {
+    font-family: "Nunito", sans-serif;
+}
+
+/* inputs and buttons don't inherit fonts by default */
+input, button, select, textarea {
+    font-family: inherit;
+}
+@import url('https://fonts.googleapis.com/css2?family=Nunito:wght@400;600;700;800&display=swap');
+body{
+        background-image: url("image/Pastel\ Grocery\ Shopping\ Landscape.png");
+    background-size: cover;
+    background-position: center;
+    background-attachment: fixed;
+    background-repeat: no-repeat;    
+}
+.card{
+    width: 100vh;
+    border-radius: 15px;
+    margin-top: 5%;
+    margin-left: 25%;
+    background-color: #fefcf74b;
+}
+.topimage{
+    width: 100vh;
+}
+.app-header{
+    display:flex ;
+    margin-left: 1.5em;
+}
+.gap h1{
+    margin-bottom: 5px;
+    margin-top: 25px;
+}
+.gap p{
+    margin-left: 5px;
+    font-weight: 600;
+}
+.backect{
+    width: 20vh;
+}
+.sparkle{
+    width: 5vh;
+    height: 5vh;
+    margin-top: 3em;
+    margin-left: 1em;
+}
+.add-section{
+    background-color: #f1edede5;
+    border-radius: 10px;
+    margin-left: 10px;
+    margin-right: 10px;
+    padding-top: 10px;
+    padding-left: 15px;
+    padding-right: 15px;
+    padding-bottom: 20px;
+}
+#add-section h2{
+    font-family: fantasy;
+}
+#shopForm{
+    display: flex;
+    gap: 10px;
+}
+#itemName:focus{
+    border-color: #3355E6;
+}
+#itemName{
+    padding-bottom: 5px;
+    padding-top: 5px;
+    padding-left: 10px;
+    width: 10em;
+    border: 1px solid #D4DBEF;
+    outline: none;
+    border-radius: 5px;
+}
+#itemQty:focus{
+    border-color: #3355E6;
+}
+#itemQty{
+    padding-bottom: 5px;
+    padding-top: 5px;
+    padding-left: 10px;
+    width: 4em;
+    border: 1px solid #D4DBEF;
+    outline: none;
+    border-radius: 5px;
+}
+#itemPrice:focus{
+    border-color: #3355E6;
+}
+#itemPrice{
+    padding-bottom: 5px;
+    padding-top: 5px;
+    padding-left: 10px;
+    width: 5em;
+    border: 1px solid #D4DBEF;
+    outline: none;
+    border-radius: 5px;
+}
+#itemCategory:focus{
+    border-color: #3355E6;
+}
+#itemCategory{
+    padding-bottom: 5px;
+    padding-top: 5px;
+    padding-left: 10px;
+    width: 8.5em;
+    border: 1px solid #D4DBEF;
+    outline: none;
+    border-radius: 5px;
+}
+option{
+    border: 1px solid #D4DBEF;
+    outline: none;
+    border-radius: 5px;
+}
+#addBtn:hover{
+    border-color: green;
+    background-color: #066616;
+}
+#addBtn{
+    padding-bottom: 2px;
+    padding-top: 2px;
+    padding-left: 16px;
+    padding-right: 16px;
+    width: 8em;
+    border: 1px solid #D4DBEF;
+    outline: none;
+    border-radius: 15px;
+    background-color: #178D2B;
+    color: white;
+}
+#errorMsg{
+    margin-top: 1em;
+    color: red;
+    font-weight: 700;
+}
+.list-section{
+    margin-left: 1em;
+    margin-top: 1em;
+}
+.toolbar{
+    margin-top: 10px;
+}
+#search{
+    padding-bottom: 10px;
+    padding-top: 5px;
+    padding-left: 5px;
+    width: 35em;
+    margin-right: 2em;
+    border: 1px solid #D4DBEF;
+    outline: none;
+    border-radius: 5px;
+}
+#search:focus{
+    border: 1px solid #567fee;
+}
+#filterCategory{
+    padding-bottom: 10px;
+    padding-top: 5px;
+    padding-left: 5px;
+    width: 10em;
+    border: 1px solid #D4DBEF;
+    outline: none;
+    border-radius: 5px;
+}
+#filterCategory:focus{
+    border: 1px solid #567fee;
+}
+.table-wrap {
+    max-height: 200px;          /* change to fit your layout */
+    overflow-y: auto;           /* vertical scroll */
+    overflow-x: auto;           /* horizontal scroll on small screens */
+    border-radius: 12px;
+    border: 1px solid #e0d6c8;  /* match your cozy theme */
+}
+
+table {
+    width: 100%;
+    border-collapse: collapse;
+    min-width: 600px;           /* stops columns getting squashed on phones */
+}
+
+thead th {
+    position: sticky;
+    top: 0;                     /* header stays visible while scrolling */
+    background: #f5ebdd;        /* needs a solid color, or rows show through */
+    z-index: 1;
+    text-align: left;
+    padding: 10px 12px;
+}
+
+tbody td {
+    padding: 10px 12px;
+    border-bottom: 1px solid #eee3d3;
+}
+
+/* optional: nicer scrollbar */
+.table-wrap::-webkit-scrollbar {
+    width: 8px;
+    height: 8px;
+}
+.table-wrap::-webkit-scrollbar-thumb {
+    background: #c9b79c;
+    border-radius: 4px;
+}
+.boughtbox {
+    width: 18px;
+    height: 18px;
+    accent-color: #178608;      /* colors the checkbox to match your theme */
+    cursor: pointer;
+}
+.deletebtn {
+    padding: 6px 12px;
+    border: none;
+    border-radius: 8px;
+    background: #e8c4b8;
+    color: #7a2e1d;
+    cursor: pointer;
+    transition: background 0.2s;
+}
+.deletebtn:hover {
+    background: #d9a695;
+}
+
+/* row hover */
+tbody tr:hover {
+    background: #fbf4e9;
+}
+
+.summary{
+    display:flex;
+    margin-top: 1em;
+    padding-top: 1em;
+    padding-bottom: 1em;
+    border-radius: 10px;
+    background-color: #e297369a;
+}.total{
+    margin-left: 4em;
+    display: flex;
+    margin-right: 2em;
+    font-weight: 700;
+    color: #7a2e1d;
+}
+.total strong{
+    font-size: 22px;
+}
+.count{
+    margin-left: 4em;
+    display: flex;
+    margin-right: 2em;
+        font-weight: 700;
+    color: #7a2e1d;
+}
+
+.count strong{
+    font-size: 22px;
+}
+.overall{
+    margin-left: 4em;
+    display: flex;
+    margin-right: 2em;
+        font-weight: 700;
+    color: #7a2e1d;
+}
+
+.overall strong{
+    font-size: 22px;
+}
+.total img{
+    width: 2.5em;
+    height: 2.5em;
+    margin-right: 10px;
+}
+.count img{
+    width: 2.5em;
+    height: 2.5em;
+    margin-right: 10px;
+}
+.overall img{
+    width: 2.5em;
+    height: 2.5em;
+    margin-right: 10px;
+}
